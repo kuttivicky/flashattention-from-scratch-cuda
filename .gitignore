@@ -1,0 +1,15 @@
+# PDFs
+*.pdf
+
+# Build artefacts
+build/
+*.exe
+*.obj
+*.o
+
+# CUDA profiler output (keeping .nsys-rep and .sqlite — they're small)
+*.nvvp
+*.qdrep
+
+# Misc
+-p/
